@@ -1,0 +1,29 @@
+# LangChain Core and Framework
+langchain
+langchain-core
+langchain-community
+
+# Agent Orchestration and ReAct
+langgraph
+langchain-classic
+
+# Google Gemini API
+langchain-google-genai
+google-genai
+
+# Tavily Web Search
+tavily-python
+
+# BeautifulSoup Web Scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
+typing-extensions
+
+rich
